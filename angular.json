@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "angular-practice-old": {
+    "angular-practice": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -56,10 +56,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "angular-practice-old:build:production"
+              "buildTarget": "angular-practice:build:production"
             },
             "development": {
-              "buildTarget": "angular-practice-old:build:development"
+              "buildTarget": "angular-practice:build:development"
             }
           },
           "defaultConfiguration": "development"

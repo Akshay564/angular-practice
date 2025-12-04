@@ -11,7 +11,7 @@ import { MenuService } from '../menu/menu.service';
   styleUrl: './app.css',
 })
 export class App implements OnInit {
-  protected readonly title = signal('angular-practice-old');
+  protected readonly title = signal('angular-practice');
   submitMessage = 'Form is invalid';
   user?: string | null;
 
