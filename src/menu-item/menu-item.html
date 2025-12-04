@@ -1,0 +1,24 @@
+<li>
+  <div (click)="toggle($event)">
+    <div class="flex gap-1.5">
+      <span>{{ item.label }}</span>
+      @if (item.children) {
+      <span>▸</span>
+      }
+    </div>
+    @if (item.isOpen && item.children?.length) {
+    <ul class="relative">
+      <div
+        class="absolute left-full bg-amber-500 top-[-30px] p-2.5 border-2"
+        [ngClass]="{
+          'translate-x-2.5': level !== 0
+        }"
+      >
+        @for (child of item.children; track $index) {
+        <app-menu-item [item]="child" [level]="level + 1"></app-menu-item>
+        }
+      </div>
+    </ul>
+    }
+  </div>
+</li>

@@ -1,0 +1,74 @@
+<div class="container">
+  <form
+    #userForm="ngForm"
+    (ngSubmit)="handleSubmit(userForm)"
+    (keyup.enter)="handleSubmit(userForm)"
+  >
+    <div class="form-element">
+      <label for="name">Name</label>
+      <input
+        class="input"
+        id="name"
+        name="name"
+        type="text"
+        ngModel
+        required
+        #nameInput="ngModel"
+      />
+
+      @if(nameInput.invalid && nameInput.touched) {
+      <div class="error">Name is required</div>
+      }
+    </div>
+
+    <div class="form-element">
+      <label for="email">Email</label>
+      <input
+        class="input"
+        id="email"
+        name="email"
+        type="email"
+        required
+        ngModel
+        #emailInput="ngModel"
+      />
+      @if(emailInput.invalid && emailInput.touched) {
+      <div class="error">Email is required</div>
+      }
+    </div>
+
+    <div class="form-element">
+      <label for="address">Address</label>
+      <input
+        class="input"
+        id="address"
+        name="address"
+        type="text"
+        required
+        ngModel
+        #addressInput="ngModel"
+      />
+      @if(addressInput.invalid && addressInput.touched) {
+      <div class="error">Address is required</div>
+      }
+    </div>
+
+    <div class="form-element">
+      <label for="mobile">Mobile</label>
+      <input class="input" id="mobile" name="mobile" type="tel" ngModel />
+    </div>
+
+    <div class="form-element">
+      <label for="age">Age</label>
+      <input class="input" id="age" name="age" type="number" ngModel />
+    </div>
+
+    <div class="form-element">
+      <label for="gender">Gender</label>
+      <select class="input" id="gender" name="gender">
+        <option>M</option>
+        <option>F</option>
+      </select>
+    </div>
+  </form>
+</div>

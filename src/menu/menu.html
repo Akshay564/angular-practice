@@ -1,0 +1,13 @@
+<div class="flex gap-5 justify-start bg-amber-500">
+  <ul class="flex">
+    @for (m of menu; track $index) {
+    <div class="m-3.5 cursor-pointer">
+      <app-menu-item [item]="m"></app-menu-item>
+    </div>
+    }
+  </ul>
+</div>
+
+<div class="container">
+  <input [formControl]="searchControl" placeholder="Search...." />
+</div>
